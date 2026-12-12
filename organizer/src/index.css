@@ -1,0 +1,61 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@800&display=swap');
+
+:root {
+  --eb-orange: #f05537;
+  --eb-purple: #1e0a3c;
+  --eb-navy: #39364f;
+  --eb-grey: #6f7287;
+  --eb-light: #f8f7fa;
+}
+
+body {
+  font-family: Inter, system-ui, sans-serif;
+  background-color: white;
+  color: #39364f;
+  margin: 0;
+}
+
+#root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.btn-primary {
+  @apply bg-eb-orange text-white px-6 py-3 rounded font-semibold transition-colors duration-200 inline-block;
+}
+
+.btn-primary:hover {
+  background-color: #d14124;
+}
+
+.btn-secondary {
+  @apply border text-eb-navy px-6 py-3 rounded font-semibold transition-colors duration-200 inline-block;
+  border-color: #39364f;
+}
+
+.btn-secondary:hover {
+  background-color: #f8f7fa;
+}
+
+.section-container {
+  @apply max-w-7xl mx-auto px-4 py-16;
+}
+
+.gradient-hero {
+  background: linear-gradient(135deg, #ffc9db 0%, #ff8e6e 100%);
+}
+
+.nav-link {
+  color: #39364f;
+  font-weight: 500;
+  transition: color 0.2s;
+}
+
+.nav-link:hover {
+  color: #f05537;
+}

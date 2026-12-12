@@ -1,0 +1,71 @@
+src/components/event/TicketBookingModal.tsx(233,22): error TS2304: Cannot find name 'ChevronLeft'.
+src/components/event/TicketBookingModal.tsx(302,22): error TS2304: Cannot find name 'ChevronDown'.
+src/components/EventCard.tsx(12,25): error TS2769: No overload matches this call.
+  Overload 1 of 4, '(value: string | number | Date): Date', gave the following error.
+    Argument of type 'string | undefined' is not assignable to parameter of type 'string | number | Date'.
+      Type 'undefined' is not assignable to type 'string | number | Date'.
+  Overload 2 of 4, '(value: string | number): Date', gave the following error.
+    Argument of type 'string | undefined' is not assignable to parameter of type 'string | number'.
+      Type 'undefined' is not assignable to type 'string | number'.
+src/components/EventCard.tsx(26,36): error TS2538: Type 'undefined' cannot be used as an index type.
+src/hooks/useEvents.ts(19,11): error TS18048: 'ev.tags' is possibly 'undefined'.
+src/hooks/useEvents.ts(47,32): error TS18048: 'a.price' is possibly 'undefined'.
+src/hooks/useEvents.ts(47,42): error TS18048: 'b.price' is possibly 'undefined'.
+src/hooks/useEvents.ts(50,32): error TS18048: 'b.price' is possibly 'undefined'.
+src/hooks/useEvents.ts(50,42): error TS18048: 'a.price' is possibly 'undefined'.
+src/hooks/useEvents.ts(53,32): error TS18048: 'a.date' is possibly 'undefined'.
+src/hooks/useEvents.ts(53,53): error TS2769: No overload matches this call.
+  Overload 1 of 3, '(that: string, locales?: LocalesArgument, options?: CollatorOptions | undefined): number', gave the following error.
+    Argument of type 'string | undefined' is not assignable to parameter of type 'string'.
+      Type 'undefined' is not assignable to type 'string'.
+  Overload 2 of 3, '(that: string, locales?: string | string[] | undefined, options?: CollatorOptions | undefined): number', gave the following error.
+    Argument of type 'string | undefined' is not assignable to parameter of type 'string'.
+      Type 'undefined' is not assignable to type 'string'.
+  Overload 3 of 3, '(that: string): number', gave the following error.
+    Argument of type 'string | undefined' is not assignable to parameter of type 'string'.
+      Type 'undefined' is not assignable to type 'string'.
+src/pages/CreateEvent.tsx(9,7): error TS2740: Type '{ title: string; category: string; description: string; startDate: string; startTime: string; endDate: string; endTime: string; location: string; organizerName: string; tickets: never[]; galleryFiles: never[]; galleryPreviews: never[]; videoUrl: string; }' is missing the following properties from type 'EventFormData': timezone, isOnline, venue, address, and 4 more.
+src/pages/CreateEvent.tsx(34,8): error TS18048: 'data.location' is possibly 'undefined'.
+src/pages/CreateEvent.tsx(35,8): error TS18048: 'data.organizerName' is possibly 'undefined'.
+src/pages/CreateEvent.tsx(106,25): error TS2488: Type 'File[] | undefined' must have a '[Symbol.iterator]()' method that returns an iterator.
+src/pages/CreateEvent.tsx(107,28): error TS2488: Type 'string[] | undefined' must have a '[Symbol.iterator]()' method that returns an iterator.
+src/pages/CreateEvent.tsx(112,25): error TS18048: 'form.galleryPreviews' is possibly 'undefined'.
+src/pages/CreateEvent.tsx(114,21): error TS18048: 'form.galleryFiles' is possibly 'undefined'.
+src/pages/CreateEvent.tsx(115,24): error TS18048: 'form.galleryPreviews' is possibly 'undefined'.
+src/pages/CreateEvent.tsx(344,16): error TS18048: 'form.galleryPreviews' is possibly 'undefined'.
+src/pages/CreateEvent.tsx(346,20): error TS18048: 'form.galleryPreviews' is possibly 'undefined'.
+src/pages/Dashboard.tsx(7,63): error TS18048: 'e.ticketsSold' is possibly 'undefined'.
+src/pages/Dashboard.tsx(8,59): error TS18048: 'e.revenue' is possibly 'undefined'.
+src/pages/Dashboard.tsx(9,58): error TS2769: No overload matches this call.
+  Overload 1 of 4, '(value: string | number | Date): Date', gave the following error.
+    Argument of type 'string | undefined' is not assignable to parameter of type 'string | number | Date'.
+      Type 'undefined' is not assignable to type 'string | number | Date'.
+  Overload 2 of 4, '(value: string | number): Date', gave the following error.
+    Argument of type 'string | undefined' is not assignable to parameter of type 'string | number'.
+      Type 'undefined' is not assignable to type 'string | number'.
+src/pages/Dashboard.tsx(29,25): error TS2344: Type 'string | undefined' does not satisfy the constraint 'string | number | symbol'.
+  Type 'undefined' is not assignable to type 'string | number | symbol'.
+src/pages/Dashboard.tsx(36,68): error TS2538: Type 'undefined' cannot be used as an index type.
+src/pages/Dashboard.tsx(43,10): error TS18048: 'event.tickets' is possibly 'undefined'.
+src/pages/Dashboard.tsx(48,24): error TS2769: No overload matches this call.
+  Overload 1 of 4, '(value: string | number | Date): Date', gave the following error.
+    Argument of type 'string | undefined' is not assignable to parameter of type 'string | number | Date'.
+      Type 'undefined' is not assignable to type 'string | number | Date'.
+  Overload 2 of 4, '(value: string | number): Date', gave the following error.
+    Argument of type 'string | undefined' is not assignable to parameter of type 'string | number'.
+      Type 'undefined' is not assignable to type 'string | number'.
+src/pages/Dashboard.tsx(48,58): error TS2769: No overload matches this call.
+  Overload 1 of 4, '(value: string | number | Date): Date', gave the following error.
+    Argument of type 'string | undefined' is not assignable to parameter of type 'string | number | Date'.
+      Type 'undefined' is not assignable to type 'string | number | Date'.
+  Overload 2 of 4, '(value: string | number): Date', gave the following error.
+    Argument of type 'string | undefined' is not assignable to parameter of type 'string | number'.
+      Type 'undefined' is not assignable to type 'string | number'.
+src/pages/Dashboard.tsx(122,59): error TS18048: 'event.ticketsSold' is possibly 'undefined'.
+src/pages/Dashboard.tsx(129,39): error TS2345: Argument of type 'string | undefined' is not assignable to parameter of type 'string'.
+  Type 'undefined' is not assignable to type 'string'.
+src/pages/Dashboard/DashboardPage.tsx(105,106): error TS18048: 'stats.totalTicketsSold' is possibly 'undefined'.
+src/pages/Dashboard/DashboardPage.tsx(209,80): error TS18048: 'event.price' is possibly 'undefined'.
+src/pages/Dashboard/DashboardPage.tsx(386,22): error TS18048: 'stats.revenueByMonth' is possibly 'undefined'.
+src/pages/Dashboard/DashboardPage.tsx(387,44): error TS18048: 'stats.revenueByMonth' is possibly 'undefined'.
+src/pages/Dashboard/DashboardPage.tsx(389,42): error TS18048: 'stats.revenueByMonth' is possibly 'undefined'.

@@ -1,0 +1,15 @@
+{
+  "name": "eventbrite-monorepo",
+  "version": "1.0.0",
+  "description": "EventBrite clone with attendee, organizer, and admin apps",
+  "scripts": {
+    "dev:attendee": "npm run dev --prefix attendee",
+    "dev:organizer": "npm run dev --prefix organizer",
+    "dev:admin": "npm run dev --prefix admin",
+    "dev": "concurrently \"npm run dev:attendee\" \"npm run dev:organizer\" \"npm run dev:admin\"",
+    "install:all": "npm install --prefix attendee && npm install --prefix organizer && npm install --prefix admin"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}

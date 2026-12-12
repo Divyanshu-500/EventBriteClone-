@@ -1,0 +1,61 @@
+@import "tailwindcss";
+
+/* Custom theme for Tailwind v4 (config is CSS-first) */
+@theme {
+  /* Primary (orange brand) */
+  --color-primary-50: #fef7ee;
+  --color-primary-100: #fdedd6;
+  --color-primary-200: #f9d7ac;
+  --color-primary-300: #f5ba77;
+  --color-primary-400: #f09240;
+  --color-primary-500: #ec741a;
+  --color-primary-600: #dd5a10;
+  --color-primary-700: #b74310;
+  --color-primary-800: #923515;
+  --color-primary-900: #762e14;
+  --color-primary-950: #401408;
+  /* Sidebar – warm dark to match primary orange */
+  --color-sidebar: #1a1614;
+  --color-sidebar-light: #231e1b;
+  --color-sidebar-hover: #2d2622;
+  --color-sidebar-active: #382f28;
+  --color-sidebar-border: rgba(255, 255, 255, 0.06);
+  /* Font */
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  /* Duration */
+  --duration-250: 250ms;
+}
+
+@layer base {
+  *,
+  *::before,
+  *::after {
+    box-sizing: border-box;
+  }
+
+  html {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+  }
+
+  body {
+    @apply bg-slate-100/80 text-slate-900 antialiased min-h-screen;
+  }
+
+  /* Consistent focus outline for keyboard users (primary orange) */
+  button:focus-visible,
+  a:focus-visible,
+  input:focus-visible,
+  [tabindex]:focus-visible {
+    outline: none;
+    box-shadow: 0 0 0 2px #f8fafc, 0 0 0 4px #ec741a;
+  }
+}
+
+/* Smooth transitions */
+@layer utilities {
+  .transition-smooth {
+    @apply transition-all duration-250 ease-in-out;
+  }
+}

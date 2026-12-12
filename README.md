@@ -8,9 +8,9 @@ A full-stack-style Event Management Platform inspired by Eventbrite, featuring s
 
 | Application | Live Website |
 |---|---|
-| 🎫 Attendee | [Visit Attendee App](PASTE_ATTENDEE_RENDER_URL) |
-| 🎤 Organizer | [Visit Organizer App](PASTE_ORGANIZER_RENDER_URL) |
-| 🛡️ Admin | [Visit Admin App](PASTE_ADMIN_RENDER_URL) |
+| 🎫 Attendee | [Visit Attendee App](https://eventbriteclone-attendee.onrender.com) |
+| 🎤 Organizer | [Visit Organizer App](https://eventbriteclone-organizer.onrender.com/) |
+| 🛡️ Admin | [Visit Admin App](https://eventbriteclone-admin.onrender.com/) |
 
 
 A small EventBrite-like monorepo containing three Vite + React apps:

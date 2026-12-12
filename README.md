@@ -1,5 +1,18 @@
 # EventBrite Clone (Monorepo)
 
+# EventBrite Clone 🎟️
+
+A full-stack-style Event Management Platform inspired by Eventbrite, featuring separate applications for Attendees, Organizers, and Administrators.
+
+## 🚀 Live Demo
+
+| Application | Live Website |
+|---|---|
+| 🎫 Attendee | [Visit Attendee App](PASTE_ATTENDEE_RENDER_URL) |
+| 🎤 Organizer | [Visit Organizer App](PASTE_ORGANIZER_RENDER_URL) |
+| 🛡️ Admin | [Visit Admin App](PASTE_ADMIN_RENDER_URL) |
+
+
 A small EventBrite-like monorepo containing three Vite + React apps:
 
 - `attendee` — attendee-facing app (Vite, React, TypeScript)

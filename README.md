@@ -1,6 +1,5 @@
 # EventBrite Clone (Monorepo)
 
-# EventBrite Clone 🎟️
 
 A full-stack-style Event Management Platform inspired by Eventbrite, featuring separate applications for Attendees, Organizers, and Administrators.
 

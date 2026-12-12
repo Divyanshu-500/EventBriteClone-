@@ -115,7 +115,7 @@ export const mockPayments: Payment[] = [
   { id: 'TXN-001', user: 'Aarav Sharma', event: 'India Tech Summit 2026', amount: 1499, status: 'Completed' },
   { id: 'TXN-002', user: 'Priya Nair', event: 'Sunburn Arena – Mumbai', amount: 2999, status: 'Completed' },
   { id: 'TXN-003', user: 'Rohan Mehta', event: 'Startup Mahakumbh', amount: 499, status: 'Pending' },
-  { id: 'TXN-004', user: 'Kajal Maurya', event: 'Kolkata Literary Festival', amount: 299, status: 'Refunded' },
+  { id: 'TXN-004', user: 'Divyanshu Maurya', event: 'Kolkata Literary Festival', amount: 299, status: 'Refunded' },
   { id: 'TXN-005', user: 'Karan Verma', event: 'Delhi Startup Pitch Night', amount: 199, status: 'Completed' },
 ]
 
@@ -123,7 +123,7 @@ export const mockUsers: User[] = [
   { id: 1, name: 'Aarav Sharma',    email: 'aarav.sharma@gmail.com',   role: 'Attendee',  registered: '2025-01-15', status: 'Active' },
   { id: 2, name: 'Priya Nair',      email: 'priya.nair@outlook.com',   role: 'Organizer', registered: '2025-02-20', status: 'Active' },
   { id: 3, name: 'Rohan Mehta',     email: 'rohan.mehta@yahoo.com',    role: 'Attendee',  registered: '2025-03-10', status: 'Suspended' },
-  { id: 4, name: 'Kajal Maurya',  email: 'kajal.mahajan@gmail.com',  role: 'Admin',     registered: '2024-11-05', status: 'Active' },
+  { id: 4, name: 'Divyanshu Maurya',  email: 'divyanshu .mahajan@gmail.com',  role: 'Admin',     registered: '2024-11-05', status: 'Active' },
   { id: 5, name: 'Karan Verma',     email: 'karan.verma@gmail.com',    role: 'Organizer', registered: '2025-04-01', status: 'Active' },
   { id: 6, name: 'Ananya Reddy',    email: 'ananya.reddy@gmail.com',   role: 'Attendee',  registered: '2025-05-12', status: 'Active' },
   { id: 7, name: 'Vikram Singh',    email: 'vikram.singh@hotmail.com', role: 'Attendee',  registered: '2025-06-08', status: 'Active' },

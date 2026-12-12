@@ -47,7 +47,7 @@ export default function Dashboard() {
       <motion.div initial={{ opacity: 0, x: -16 }} animate={{ opacity: 1, x: 0 }} transition={{ duration: 0.4 }}>
         <p className="text-xs font-medium mb-1" style={{ color: '#9CA3AF' }}>{today}</p>
         <h1 className="text-2xl font-bold tracking-tight" style={{ color: '#111827' }}>
-          Good morning, kajal 👋
+          Good morning, divyanshu  👋
         </h1>
         <p className="text-sm mt-1" style={{ color: '#6B7280' }}>
           Here's what's happening on your platform today.

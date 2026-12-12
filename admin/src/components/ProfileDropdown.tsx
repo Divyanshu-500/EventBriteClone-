@@ -46,7 +46,7 @@ export default function ProfileDropdown() {
         </div>
         <div style={{ textAlign: 'left' }}>
           <p style={{ fontSize: '12.5px', fontWeight: 700, color: '#0F1117', lineHeight: 1.2, letterSpacing: '-0.01em' }}>
-            Kajal Maurya
+            Divyanshu Maurya
           </p>
           <p style={{ fontSize: '11px', color: '#9CA3AF', fontWeight: 500 }}>Super Admin</p>
         </div>
@@ -99,10 +99,10 @@ export default function ProfileDropdown() {
               </div>
               <div>
                 <p style={{ fontSize: '13px', fontWeight: 700, color: '#0F1117', letterSpacing: '-0.01em' }}>
-                  Kajal Maurya
+                  Divyanshu Maurya
                 </p>
                 <p style={{ fontSize: '11px', color: '#9CA3AF', marginTop: '1px' }}>
-                  kajal@eventadmin.in
+                  divyanshu @eventadmin.in
                 </p>
               </div>
             </div>

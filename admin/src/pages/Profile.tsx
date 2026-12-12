@@ -41,8 +41,8 @@ const typeConfig = {
 export default function Profile() {
   const [activeTab, setActiveTab] = useState('Overview')
   const [editMode, setEditMode]   = useState(false)
-  const [name,     setName]       = useState('Kajal Maurya')
-  const [email,    setEmail]      = useState('kajal@eventadmin.in')
+  const [name,     setName]       = useState('Divyanshu Maurya')
+  const [email,    setEmail]      = useState('divyanshu @eventadmin.in')
   const [phone,    setPhone]      = useState('+91 98765 43210')
   const [location, setLocation]   = useState('Mumbai, India')
   const [bio,      setBio]        = useState('Super Admin managing the EventAdmin platform. Overseeing all events, users, and transactions across India.')
@@ -100,7 +100,7 @@ export default function Profile() {
                 <Star size={10} fill="#D97706" /> Verified
               </span>
             </div>
-            <p style={{ fontSize: 13, color: '#6B7280', marginTop: 4 }}>kajal@eventadmin.in · Mumbai, India · Member since Jan 2024</p>
+            <p style={{ fontSize: 13, color: '#6B7280', marginTop: 4 }}>divyanshu @eventadmin.in · Mumbai, India · Member since Jan 2024</p>
             <p style={{ fontSize: 13, color: '#4B5563', marginTop: 8, lineHeight: 1.6, maxWidth: 560 }}>{bio}</p>
           </div>
 

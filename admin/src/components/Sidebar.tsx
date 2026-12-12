@@ -268,7 +268,7 @@ function SidebarProfile() {
         </div>
         <div style={{ flex: 1, textAlign: 'left', minWidth: 0 }}>
           <p style={{ color: '#fff', fontSize: '13px', fontWeight: 600, lineHeight: 1.2, letterSpacing: '-0.01em' }}>
-            Kajal Maurya
+            Divyanshu Maurya
           </p>
           <p style={{ color: 'rgba(255,255,255,0.28)', fontSize: '11px', marginTop: '2px', fontWeight: 500 }}>
             Super Admin

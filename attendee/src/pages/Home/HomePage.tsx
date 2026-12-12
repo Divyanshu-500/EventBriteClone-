@@ -4,6 +4,7 @@ import { ChevronLeft, ChevronRight, ArrowUpRight, MapPin, ChevronDown } from 'lu
 import CategoryCard from '../../components/event/CategoryCard'
 import EventCard from '../../components/event/EventCard'
 import { mockEvents, mockCategories, mockCities, popularCities } from '../../utils/mockData'
+import bannerImage from '../../assets/banner.png'
 
 const tabs = ['All', 'For you', 'Today', 'This weekend']
 
@@ -63,7 +64,7 @@ const HomePage: React.FC = () => {
       {/* Hero Banner */}
       <section className="relative w-full overflow-hidden flex justify-center" style={{ height: '400px' }}>
         <img
-          src="/src/assets/banner.png"
+          src={bannerImage}
           alt="Live Music Event"
           className="h-full object-cover rounded-2xl"
           style={{ width: '90%' }}
